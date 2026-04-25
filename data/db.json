@@ -1,0 +1,47 @@
+{
+  "blogs": [
+    {
+      "title": "Renault Duster Safety Rating: 5 Stars From Bharat NCAP",
+      "img": "https://img.indianautosblog.com/2026/04/21/renault-duster-crash-test-cba1.jpg",
+      "body": "The Duster delivered an impressive score of 30.49 out of 32 in Adult Occupant Protection and 45 out of 49 in Child Occupant Protection. These results were achieved across multiple variants, including Turbo 160 MT and DCT trims, with the 5-star rating applicable across the entire lineup—no compromises between variants.\n\nBuilt on Renault’s RGMP platform, the new Duster has been engineered from the ground up to meet stringent safety benchmarks. Its reinforced structure ensures consistent crash protection, aligning with the brand’s global “Human First” philosophy.",
+      "author": "mario",
+      "id": "8-b-L6BR87c"
+    },
+    {
+      "title": "The Future of Electric Vehicles in 2025",
+      "img": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800",
+      "body": "Electric vehicles are rapidly transforming the automotive landscape. With major manufacturers committing to all-electric lineups by 2030, the infrastructure for charging stations is expanding at an unprecedented rate. Battery technology has seen remarkable improvements, with solid-state batteries promising ranges exceeding 600 miles on a single charge.\n\nGovernments worldwide are offering incentives to accelerate adoption, while consumers are increasingly drawn to lower maintenance costs and zero emissions. The shift is not just about cars—electric trucks, buses, and even aircraft are entering the market.",
+      "author": "yoshi",
+      "id": "a1b2c3d4e5f"
+    },
+    {
+      "title": "Mastering React Hooks: A Complete Guide",
+      "img": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+      "body": "React Hooks have revolutionized how we write components. useState, useEffect, and useContext form the foundation, but custom hooks are where the real power lies. By extracting reusable logic into custom hooks, you can share stateful behavior across components without changing your component hierarchy.\n\nIn this guide, we explore advanced patterns like useReducer for complex state management, useMemo and useCallback for performance optimization, and how to properly handle cleanup in useEffect to prevent memory leaks.",
+      "author": "mario",
+      "id": "g6h7i8j9k0l"
+    },
+    {
+      "title": "Exploring the Hidden Beaches of Southeast Asia",
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+      "body": "Southeast Asia is home to some of the world's most pristine and untouched beaches. From the limestone karsts of El Nido in the Philippines to the pink sands of Komodo Island in Indonesia, these destinations offer crystal-clear waters and vibrant marine life.\n\nTravelers can enjoy world-class snorkeling, fresh seafood, and stunning sunsets without the crowds of more touristy spots. The best time to visit is during the dry season from November to April, when the seas are calm and the skies are clear.",
+      "author": "yoshi",
+      "id": "m1n2o3p4q5r"
+    },
+    {
+      "title": "The Art of Minimalist Living",
+      "img": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800",
+      "body": "Minimalism is more than just decluttering your home—it's a mindset that prioritizes intentionality and purpose. By focusing on what truly matters, you can reduce stress, save money, and create space for meaningful experiences.\n\nStart small: remove one item a day, unsubscribe from unnecessary emails, and practice saying no to commitments that don't align with your values. The goal isn't to own nothing, but to ensure that everything you own serves a purpose or brings you joy.",
+      "author": "mario",
+      "id": "s6t7u8v9w0x"
+    },
+    {
+      "title": "SpaceX Starship: The Next Giant Leap",
+      "img": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=800",
+      "body": "SpaceX's Starship represents the most ambitious space vehicle ever built. Designed to carry humans to Mars and beyond, this fully reusable rocket system aims to dramatically reduce the cost of space travel.\n\nRecent test flights have demonstrated successful stage separation and controlled descent. With NASA selecting Starship as the lunar lander for the Artemis program, the dream of establishing a permanent human presence beyond Earth is closer than ever.",
+      "author": "yoshi",
+      "id": "y1z2a3b4c5d"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
